@@ -1,0 +1,57 @@
+/* ===== DASHBOARD LAYOUT ===== */
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+}
+
+.sidebar p {
+  margin: 8px 0;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar p:hover {
+  background: #f0f0f0;
+}
+
+.sidebar p.active {
+  background: #e6f0ff;
+  font-weight: bold;
+}
+
+.sidebar .logout {
+  margin-top: 20px;
+  color: red;
+  font-weight: bold;
+}
+
+/* ===== CONTENT AREA ===== */
+
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto; /* IMPORTANT */
+}
+
+.content-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 100%;
+}
